@@ -1,0 +1,71 @@
+---
+name: webcraft-atelier
+description: Design and build premium websites end to end — layout, typography, colour, motion, 3D, React components and deployment verification. Use when creating, redesigning or polishing any website, landing page, portfolio or web app UI.
+---
+
+Copyright (c) 2026 Mohammad Shafee. This skill is an original work by Mohammad Shafee.
+
+# Webcraft Atelier
+
+One workflow that connects visual design, motion, 3D and frontend engineering, so a site looks premium and still loads fast, works on mobile, and is verified live before it is called done.
+
+## 1. Decide the look before the code
+- Name the feeling in one line (dark luxury, clean SaaS, playful creator, editorial).
+- Pick one display font and one body font. Never more than two families.
+- Pick a palette of 3 colours: base, surface, accent. Accent is for action, not decoration everywhere.
+- Decide the signature element: the one thing people remember (a crystal, a ring mark, a hero motion, a colour).
+
+## 2. Layout rules
+- One idea per screen section. If a section needs a paragraph to explain it, split it.
+- Mobile first: design at 390px, then expand. Check nothing scrolls sideways.
+- Generous spacing beats decoration. When a design looks cheap, first remove, then add.
+- Cards in a grid must align: same heights, same padding, buttons on one line.
+
+## 3. Motion rules
+- Motion must explain or delight, never distract. One hero motion, small hover motions, nothing else moving constantly.
+- Animate transform and opacity only. Never animate width, height or top/left.
+- Every animation needs a reduced-motion fallback.
+- Scroll animations trigger once, settle fast, and never hide content if JavaScript fails.
+
+## 4. 3D rules
+- 3D is a signature, not a background tax. One scene, lazy-loaded, with a poster fallback.
+- Cap pixel ratio, pause when off-screen, and always test the no-WebGL path.
+- If the 3D does not load on a real phone, the page must still look finished.
+
+## 5. Component rules
+- Build small, named components: Nav, Hero, Card, Button, Section. Reuse before inventing.
+- Buttons say what happens: "Download card", not "Click here".
+- Every image has alt text, fixed aspect ratio, and a loading state that matches its shape.
+- Forms validate inline and confirm success visibly.
+
+## 6. Quality gates before deploy
+- Lighthouse: performance, accessibility, best practices all checked, not assumed.
+- Test 390px mobile, tablet, and 1440px desktop screenshots.
+- Test light and dark theme, and one RTL language if the site is multilingual.
+- No placeholder text, no invented numbers, no dead buttons.
+
+## 7. Deploy and verify live
+- Deploy only with the owner's explicit go-ahead.
+- After deploy, poll the live health/version marker until the new version answers.
+- Open the live pages and confirm the new content is actually there. A commit is not proof.
+- Report live only after verification, with the version and URL.
+
+## Failure handling
+- Design looks AI-generated: reduce gradients, increase spacing, use real photography, tighten typography.
+- Page feels slow: cut the heaviest asset first, usually video or 3D, before micro-optimising code.
+- Layout breaks on mobile: find the one element wider than the screen; it is almost always a fixed width or a long unbroken word.
+
+## Reference sections
+
+Read the matching file in `references/` before doing that part of the work:
+
+1. `references/01-design-direction.md` — feeling, signature element, references
+2. `references/02-typography.md` — families, scale, line length
+3. `references/03-colour-and-theme.md` — palette roles, tokens, light and dark
+4. `references/04-layout-and-grid.md` — mobile first, spacing, card alignment
+5. `references/05-motion-principles.md` — when motion earns its place
+6. `references/06-scroll-animation.md` — reveals, stagger, no-JS safety
+7. `references/07-3d-scenes.md` — lazy 3D with poster fallback
+8. `references/08-react-components.md` — small named reusable components
+9. `references/09-responsive-and-rtl.md` — widths, tap targets, mirroring
+10. `references/10-accessibility.md` — alt text, keyboard, forms, focus
