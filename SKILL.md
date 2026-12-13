@@ -36,7 +36,9 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Build small, named components: Nav, Hero, Card, Button, Section. Reuse before inventing.
 - Buttons say what happens: "Download card", not "Click here".
 - Every image has alt text, fixed aspect ratio, and a loading state that matches its shape.
-- Forms validate inline and confirm success visibly.
+- Images are budgeted assets: hero eager and preloaded once, below-fold lazy, never served larger than twice the displayed size, and the page still reads finished with images blocked.
+- Forms ask for less: every field justified and visibly labelled, errors beside the field in plain words with typed content kept, submit button naming the outcome, success stating what happens next.
+- Navigation answers where am I, what else is here, and how do I do the main thing: five or fewer top-level items in the visitor's words, main action distinct, current page marked, mobile menu scroll-locked with large tap targets and an obvious close.
 
 ## 6. Quality gates before deploy
 - Lighthouse: performance, accessibility, best practices all checked, not assumed.
@@ -69,3 +71,6 @@ Read the matching file in `references/` before doing that part of the work:
 8. `references/08-react-components.md` — small named reusable components
 9. `references/09-responsive-and-rtl.md` — widths, tap targets, mirroring
 10. `references/10-accessibility.md` — alt text, keyboard, forms, focus
+11. `references/11-images-and-media.md` — image jobs, weight budgets, loading, alt text, video
+12. `references/12-forms-and-input.md` — fewer fields, labels, helpful validation, success states
+13. `references/13-navigation-and-menus.md` — structure, desktop and mobile menus, footer, states
