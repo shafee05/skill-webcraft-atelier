@@ -39,6 +39,9 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Images are budgeted assets: hero eager and preloaded once, below-fold lazy, never served larger than twice the displayed size, and the page still reads finished with images blocked.
 - Forms ask for less: every field justified and visibly labelled, errors beside the field in plain words with typed content kept, submit button naming the outcome, success stating what happens next.
 - Navigation answers where am I, what else is here, and how do I do the main thing: five or fewer top-level items in the visitor's words, main action distinct, current page marked, mobile menu scroll-locked with large tap targets and an obvious close.
+- Heroes pass the five-second test: outcome headline, one supporting line, one main action above the fold on mobile, visual that proves the headline, real proof only.
+- Cards share one anatomy and one action baseline per grid: same order, media ratio and badge corner, honest ratings with counts and real payable prices, skeleton and empty states designed.
+- Glass is one level per view over a background with real depth: translucent fill, blur, hairline border and soft shadow together, contrast checked over the busiest area, solid fallback, tested on a mid-range phone.
 
 ## 6. Quality gates before deploy
 - Lighthouse: performance, accessibility, best practices all checked, not assumed.
@@ -74,3 +77,6 @@ Read the matching file in `references/` before doing that part of the work:
 11. `references/11-images-and-media.md` — image jobs, weight budgets, loading, alt text, video
 12. `references/12-forms-and-input.md` — fewer fields, labels, helpful validation, success states
 13. `references/13-navigation-and-menus.md` — structure, desktop and mobile menus, footer, states
+14. `references/14-hero-sections.md` — five-second test, composition, proof, hero media
+15. `references/15-cards-and-grids.md` — card anatomy, alignment, honest meta, states
+16. `references/16-glass-and-surfaces.md` — glass panels, surface hierarchy, fallbacks
