@@ -42,6 +42,9 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Heroes pass the five-second test: outcome headline, one supporting line, one main action above the fold on mobile, visual that proves the headline, real proof only.
 - Cards share one anatomy and one action baseline per grid: same order, media ratio and badge corner, honest ratings with counts and real payable prices, skeleton and empty states designed.
 - Glass is one level per view over a background with real depth: translucent fill, blur, hairline border and soft shadow together, contrast checked over the busiest area, solid fallback, tested on a mid-range phone.
+- Next.js structure: pages compose, components hold logic, server-render by default and make only the smallest interactive piece a client component; each route owns its title, description and not-found path, secrets stay server-side, production build passes clean.
+- Performance is a written budget judged on a mid-range phone: first screen first, images at most twice displayed size, two font families maximum, space reserved so nothing jumps, every third-party script justified or deferred.
+- Search and sharing metadata introduces the page honestly: unique title and description per page, one main heading, real text not baked into images, designed share preview tested before launch, no invented ratings or claims.
 
 ## 6. Quality gates before deploy
 - Lighthouse: performance, accessibility, best practices all checked, not assumed.
@@ -80,3 +83,6 @@ Read the matching file in `references/` before doing that part of the work:
 14. `references/14-hero-sections.md` — five-second test, composition, proof, hero media
 15. `references/15-cards-and-grids.md` — card anatomy, alignment, honest meta, states
 16. `references/16-glass-and-surfaces.md` — glass panels, surface hierarchy, fallbacks
+17. `references/17-nextjs-structure.md` — routes, server-first components, build hygiene
+18. `references/18-performance-budget.md` — weight budget, first screen, no layout shift
+19. `references/19-seo-and-sharing.md` — titles, structure, share previews, honesty
