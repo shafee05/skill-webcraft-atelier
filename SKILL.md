@@ -45,6 +45,9 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Next.js structure: pages compose, components hold logic, server-render by default and make only the smallest interactive piece a client component; each route owns its title, description and not-found path, secrets stay server-side, production build passes clean.
 - Performance is a written budget judged on a mid-range phone: first screen first, images at most twice displayed size, two font families maximum, space reserved so nothing jumps, every third-party script justified or deferred.
 - Search and sharing metadata introduces the page honestly: unique title and description per page, one main heading, real text not baked into images, designed share preview tested before launch, no invented ratings or claims.
+- Diagrams carry one message in the form matching the relationship: readable at phone width with real-text labels, colour encoding meaning and paired with labels, honest scales and arrows only where direction is real.
+- Editorial pages protect reading comfort: narrow measure, one spacing rhythm, headings that tell the story alone, images placed where the text refers to them with informative captions, no layout shift as media loads.
+- Dark luxury is layered near-black with one believable light source and one precious accent spent sparingly: metallic only on small elements, body contrast checked on real surfaces, slow weighted motion, media lit in the same palette.
 
 ## 6. Quality gates before deploy
 - Lighthouse: performance, accessibility, best practices all checked, not assumed.
@@ -86,3 +89,6 @@ Read the matching file in `references/` before doing that part of the work:
 17. `references/17-nextjs-structure.md` — routes, server-first components, build hygiene
 18. `references/18-performance-budget.md` — weight budget, first screen, no layout shift
 19. `references/19-seo-and-sharing.md` — titles, structure, share previews, honesty
+20. `references/20-diagrams-and-visuals.md` — one message, form, labels, honest scales
+21. `references/21-editorial-pages.md` — measure, rhythm, scannable structure, captions
+22. `references/22-dark-luxury-look.md` — layered darkness, one accent, weighted motion
