@@ -48,6 +48,9 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Diagrams carry one message in the form matching the relationship: readable at phone width with real-text labels, colour encoding meaning and paired with labels, honest scales and arrows only where direction is real.
 - Editorial pages protect reading comfort: narrow measure, one spacing rhythm, headings that tell the story alone, images placed where the text refers to them with informative captions, no layout shift as media loads.
 - Dark luxury is layered near-black with one believable light source and one precious accent spent sparingly: metallic only on small elements, body contrast checked on real surfaces, slow weighted motion, media lit in the same palette.
+- Component libraries lend behaviour, never the look: adopt only against a written needs list, map every value onto site tokens, wrap each piece once behind your own named component, and design every state including focus, disabled, loading, error and empty.
+- Testing means screenshots and behaviour, not one local glance: full pages at phone, tablet and desktop widths, states and long content shot, keyboard journey and form paths walked, reduced motion and blocked images checked.
+- Deploy is a claim, verification is proof: owner approval first, one change at a time, live version marker confirmed changed, changed and deep pages opened on the real domain at phone width too, rollback known before it is needed.
 
 ## 6. Quality gates before deploy
 - Lighthouse: performance, accessibility, best practices all checked, not assumed.
@@ -92,3 +95,6 @@ Read the matching file in `references/` before doing that part of the work:
 20. `references/20-diagrams-and-visuals.md` — one message, form, labels, honest scales
 21. `references/21-editorial-pages.md` — measure, rhythm, scannable structure, captions
 22. `references/22-dark-luxury-look.md` — layered darkness, one accent, weighted motion
+23. `references/23-component-libraries.md` — borrow behaviour, own the look, wrap once
+24. `references/24-testing-and-screenshots.md` — three widths, states, keyboard, real content
+25. `references/25-deploy-and-verify-live.md` — approval, version marker, live proof, rollback
