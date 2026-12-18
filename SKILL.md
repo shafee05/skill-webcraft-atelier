@@ -64,6 +64,13 @@ One workflow that connects visual design, motion, 3D and frontend engineering, s
 - Open the live pages and confirm the new content is actually there. A commit is not proof.
 - Report live only after verification, with the version and URL.
 
+## 8. Final checklist
+- Feeling, fonts, palette and signature element are named and consistent on every page.
+- Phone, tablet and desktop screenshots pass: no sideways scroll, no overlap, no dead buttons, no placeholder text.
+- Keyboard journey, form success and error states, reduced motion, and blocked-image path all work.
+- Performance budget, share preview and accessibility checks pass on a mid-range phone, not only on desktop.
+- Live version marker changed and the changed pages were opened on the real domain before reporting done.
+
 ## Failure handling
 - Design looks AI-generated: reduce gradients, increase spacing, use real photography, tighten typography.
 - Page feels slow: cut the heaviest asset first, usually video or 3D, before micro-optimising code.

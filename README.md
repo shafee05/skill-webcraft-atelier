@@ -9,10 +9,13 @@ A premium website skill by Mohammad Shafee. One workflow connecting visual desig
 - Motion that explains or delights, with reduced-motion fallback
 - 3D as a signature, lazy-loaded, with poster fallback
 - Component rules for Nav, Hero, Card, Button, forms and images
-- Quality gates: Lighthouse, screenshots, themes, RTL
-- Deploy and verify live before reporting done
+- Hero sections, cards and grids, glass and surfaces, dark luxury look
+- Next.js structure, performance budget, SEO and share previews
+- Diagrams and visuals, editorial pages, component libraries
+- Quality gates: Lighthouse, screenshots at three widths, themes, RTL, testing
+- Deploy and verify live before reporting done, with rollback known
 
-Reference sections in `references/` go deeper on design direction, typography, colour, layout, motion, scroll animation, 3D, React components, responsive and RTL design, and accessibility. More sections are added as the skill grows.
+All 25 reference sections in `references/` are complete: design direction, typography, colour and theme, layout and grid, motion principles, scroll animation, 3D scenes, React components, responsive and RTL, accessibility, images and media, forms and input, navigation and menus, hero sections, cards and grids, glass and surfaces, Next.js structure, performance budget, SEO and sharing, diagrams and visuals, editorial pages, dark luxury look, component libraries, testing and screenshots, and deploy and verify live.
 
 ## Install as a skill
 
@@ -42,7 +45,7 @@ No dependencies. SKILL.md is plain Markdown with standard skill frontmatter (nam
 
 ## Version
 
-- v1.0.0, December 2026, by Mohammad Shafee
+- v1.0.0, 18 December 2026, complete with all 25 reference sections, by Mohammad Shafee
 
 ## Author
 
